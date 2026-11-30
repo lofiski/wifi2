@@ -1,0 +1,8 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+FC:3F:FC:62:28:FE, 2026-11-29 19:43:23, 2026-11-29 19:51:37, 11, 180, WPA2, CCMP, PSK, -68,     1832,      820,   0.  0.  0.  0,   9, ZY-737761, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+36:C2:3C:AF:6D:AC, 2026-11-29 19:43:23, 2026-11-29 19:51:37, -68,     2392, FC:3F:FC:62:28:FE,
+D2:A9:CB:E1:92:C5, 2026-11-29 19:43:23, 2026-11-29 19:51:34, -69,     1172, FC:3F:FC:62:28:FE,
+
