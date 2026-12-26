@@ -25,8 +25,9 @@ while true;do timeout -s INT 5s aireplay-ng -0 0 -a  82:94:10:A2:C7:4C  wlan0mon
 sed -i "s@http://http.kali.org/kali@https://mirrors.tuna.tsinghua.edu.cn/kali@g" /etc/apt/sources.list
 
 ```
-# wifi2
-# wifi2
-# wifi2
-# wifi2
-# wifi2
+
+```
+xset s off
+xset s noblank
+xset -dpms
+```
